@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=2ec4b6&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=ParthGawli37&style=for-the-badge&color=2ec4b6&label=PROFILE+VIEWS" />
 </p>
 
 ---
@@ -97,25 +97,25 @@ flowchart LR
 
 | Project | Description | Stack |
 |---|---|---|
-| [**web-automation-framework**](https://github.com/YOUR_GITHUB_USERNAME/) | Hybrid POM + data-driven framework with parallel runs & Allure reports | Selenium · Java · TestNG |
-| [**mobile-test-suite**](https://github.com/YOUR_GITHUB_USERNAME/) | Android E2E suite on emulators & real devices | Appium · Java |
-| [**api-test-suite**](https://github.com/YOUR_GITHUB_USERNAME/) | Contract & functional API tests wired into CI | RestAssured · Postman |
+| [**web-automation-framework**](https://github.com/ParthGawli37/) | Hybrid POM + data-driven framework with parallel runs & Allure reports | Selenium · Java · TestNG |
+| [**mobile-test-suite**](https://github.com/ParthGawli37/) | Android E2E suite on emulators & real devices | Appium · Java |
+| [**api-test-suite**](https://github.com/ParthGawli37/) | Contract & functional API tests wired into CI | RestAssured · Postman |
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ParthGawli37&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParthGawli37&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=ParthGawli37&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ParthGawli37&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
