@@ -93,15 +93,6 @@ flowchart LR
 
 ---
 
-### 📂 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**web-automation-framework**](https://github.com/ParthGawli37/) | Hybrid POM + data-driven framework with parallel runs & Allure reports | Selenium · Java · TestNG |
-| [**mobile-test-suite**](https://github.com/ParthGawli37/) | Android E2E suite on emulators & real devices | Appium · Java |
-| [**api-test-suite**](https://github.com/ParthGawli37/) | Contract & functional API tests wired into CI | RestAssured · Postman |
-
----
 
 ### 📊 GitHub Stats
 
