@@ -96,17 +96,25 @@ flowchart LR
 
 ### 📊 GitHub Stats
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=ParthGawli37&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=ParthGawli37\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ParthGawli37&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ParthGawli37\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ParthGawli37&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParthGawli37&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=ParthGawli37&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=ParthGawli37\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak Stats" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ParthGawli37&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ParthGawli37&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=ParthGawli37\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Activity Graph" />
-\</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ParthGawli37&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</p>
 
 ---
 
-\<p align="center">   \<i>"Quality is never an accident; it is always the result of intelligent effort."\</i> \</p>
+<p align="center">
+  <i>"Quality is never an accident; it is always the result of intelligent effort."</i>
+</p>
 
-\<p align="center">   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2c5364,50:203a43,100:0f2027\&height=120\&section=footer)" alt="Footer" /> \</p>
-
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" />
+</p>
